@@ -1,0 +1,4 @@
+streamlit>=1.67
+google-genai>=3.6
+pypdf>=5.1
+pillow>=11.0
